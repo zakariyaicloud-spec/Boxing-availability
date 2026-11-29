@@ -1,7 +1,7 @@
-Run at 2026-11-28T22:21:14.070Z
-FAIL  jh-burnley: Unexpected token '<', "<!DOCTYPE "... is not valid JSON
-FAIL  jh-dewsbury: Unexpected token '<', "<!DOCTYPE "... is not valid JSON
-FAIL  jh-edgbaston: Unexpected token '<', "<!DOCTYPE "... is not valid JSON
+Run at 2026-11-29T14:51:53.291Z
+OK    jh-burnley: 10 days, 78 times
+OK    jh-dewsbury: 12 days, 56 times
+OK    jh-edgbaston: 25 days, 113 times
 OK    sm-oldbury: 3 days, 3 times
 OK    sm-droitwich: 8 days, 8 times
-OK    hm-mayfair: 19 days, 541 times
+OK    hm-mayfair: 18 days, 526 times
