@@ -1,7 +1,7 @@
-Run at 2026-11-30T17:57:30.957Z
+Run at 2026-12-01T09:14:17.266Z
 OK    jh-burnley: 10 days, 78 times
-OK    jh-dewsbury: 12 days, 56 times
+OK    jh-dewsbury: 13 days, 62 times
 OK    jh-edgbaston: 24 days, 112 times
-OK    sm-oldbury: 3 days, 3 times
+OK    sm-oldbury: 4 days, 4 times
 OK    sm-droitwich: 8 days, 8 times
-OK    hm-mayfair: 17 days, 490 times
+OK    hm-mayfair: 16 days, 480 times
