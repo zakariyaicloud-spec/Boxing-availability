@@ -1,7 +1,7 @@
-Run at 2026-12-07T18:00:03.701Z
+Run at 2026-12-08T06:38:38.731Z
 OK    jh-burnley: 7 days, 48 times
-OK    jh-dewsbury: 10 days, 52 times
+OK    jh-dewsbury: 11 days, 58 times
 OK    jh-edgbaston: 11 days, 50 times
 FAIL  sm-oldbury: locator.waitFor: Timeout 30000ms exceeded.
 FAIL  sm-droitwich: locator.waitFor: Timeout 30000ms exceeded.
-OK    hm-mayfair: 17 days, 490 times
+OK    hm-mayfair: 16 days, 479 times
