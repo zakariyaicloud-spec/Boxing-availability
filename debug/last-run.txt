@@ -1,7 +1,7 @@
-Run at 2026-12-20T11:27:28.007Z
-OK    jh-burnley: 7 days, 44 times
-OK    jh-dewsbury: 10 days, 52 times
-OK    jh-edgbaston: 12 days, 51 times
+Run at 2026-12-20T19:44:10.845Z
+FAIL  jh-burnley: Unexpected token '<', "<!DOCTYPE "... is not valid JSON
+FAIL  jh-dewsbury: Unexpected token '<', "<!DOCTYPE "... is not valid JSON
+FAIL  jh-edgbaston: Unexpected token '<', "<!DOCTYPE "... is not valid JSON
 FAIL  sm-oldbury: locator.waitFor: Timeout 30000ms exceeded.
 FAIL  sm-droitwich: locator.waitFor: Timeout 30000ms exceeded.
-OK    hm-mayfair: 18 days, 533 times
+FAIL  hm-mayfair: Wix returned 403
