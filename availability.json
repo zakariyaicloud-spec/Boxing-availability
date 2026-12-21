@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T13:55:01.014Z",
+ "updated": "2026-12-21T22:49:45.845Z",
  "clinics": {
   "jh-burnley": {
    "checked": "2026-12-21T13:55:01.014Z",
@@ -62,7 +62,8 @@
      "08:20",
      "08:30"
     ]
-   }
+   },
+   "lastError": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
   },
   "jh-dewsbury": {
    "checked": "2026-12-21T13:55:01.014Z",
@@ -139,7 +140,8 @@
      "08:00",
      "08:10"
     ]
-   }
+   },
+   "lastError": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
   },
   "jh-edgbaston": {
    "checked": "2026-12-21T13:55:01.014Z",
@@ -224,7 +226,8 @@
      "18:40",
      "18:50"
     ]
-   }
+   },
+   "lastError": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
   },
   "sm-oldbury": {
    "checked": "2026-12-01T09:14:17.266Z",
@@ -275,28 +278,8 @@
    "lastError": "locator.waitFor: Timeout 30000ms exceeded."
   },
   "hm-mayfair": {
-   "checked": "2026-12-21T13:55:01.014Z",
+   "checked": "2026-12-21T22:49:45.845Z",
    "days": {
-    "2026-12-21": [
-     "14:00",
-     "14:30",
-     "15:00",
-     "15:30",
-     "16:00",
-     "16:30",
-     "17:00",
-     "17:30",
-     "18:00",
-     "18:30",
-     "19:00",
-     "19:30",
-     "20:00",
-     "20:30",
-     "21:00",
-     "21:30",
-     "22:00",
-     "22:30"
-    ],
     "2026-12-25": [
      "08:00",
      "08:30",
